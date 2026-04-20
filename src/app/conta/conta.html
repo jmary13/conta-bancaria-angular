@@ -1,0 +1,20 @@
+<h2>Conta Bancária</h2>
+
+<p><strong>Saldo:</strong> R$ {{ saldo }}</p>
+
+<input type="number" #valor />
+
+<button (click)="depositar(valor.value)">Depositar</button>
+<button (click)="sacar(valor.value)">Sacar</button>
+
+<hr />
+
+<h3>Extrato</h3>
+
+<ul>
+  <li *ngFor="let item of extrato">
+    {{ item.tipo }}: R$ {{ item.valor }}
+    <br>
+    <small>{{ item.data | date:'short' }}</small>
+  </li>
+</ul>
