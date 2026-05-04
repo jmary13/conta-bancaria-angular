@@ -1,0 +1,63 @@
+<div class="app">
+
+  <header class="topo">
+    <div class="logo">
+      <span class="caixa">Banco Digital</span>
+      <strong class="marca">
+        CAI<span class="x">X</span>A
+      </strong>
+    </div>
+
+    <div class="menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <div class="usuario">
+    <div class="avatar">M</div>
+    <h2>Olá, Maria Silva!</h2>
+  </div>
+
+  <div class="saldo">
+    <p>Saldo</p>
+    <h1>{{ saldo | currency:'BRL':'symbol':'1.2-2' }}</h1>
+  </div>
+
+  <div class="acoes">
+    <input type="number" #valor placeholder="Digite o valor" />
+
+    <button class="depositar" (click)="depositar(valor.value)">
+      Depositar
+    </button>
+
+    <button class="sacar" (click)="sacar(valor.value)">
+      Sacar
+    </button>
+  </div>
+
+  <h3>Extrato</h3>
+
+  <div class="extrato">
+    <div *ngFor="let item of extrato" class="card">
+
+      <div class="linha-topo">
+        <strong [ngClass]="item.tipo === 'Depósito' ? 'positivo' : 'negativo'">
+          {{ item.tipo === 'Depósito' ? '+' : '-' }}
+          {{ item.valor | currency:'BRL':'symbol':'1.2-2' }}
+        </strong>
+
+        <span class="data">
+          {{ item.data | date:'short' }}
+        </span>
+      </div>
+
+      <div class="linha-baixo">
+        <small>{{ item.tipo }}</small>
+      </div>
+
+    </div>
+  </div>
+
+</div>

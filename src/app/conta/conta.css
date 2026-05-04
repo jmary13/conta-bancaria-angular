@@ -1,0 +1,186 @@
+/* app geral */
+.app {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  padding: 15px;
+  max-width: 400px;
+  margin: auto;
+}
+
+/* topo */
+.topo {
+  background: #005ca9;
+  color: white;
+  padding: 16px;
+  border-radius: 0 0 15px 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+}
+
+.caixa {
+  color: #ff7a00;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.marca {
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+/* X da CAIXA */
+.x {
+  color: #ff7a00;
+  font-weight: bold;
+}
+
+/* menu hambúrguer */
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.menu span {
+  width: 22px;
+  height: 3px;
+  background: white;
+  border-radius: 2px;
+}
+
+/* usuário */
+.usuario {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.avatar {
+  width: 45px;
+  height: 45px;
+  background: #ff7a00;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+}
+
+/* saldo */
+.saldo {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.saldo p {
+  color: #666;
+  margin-bottom: 5px;
+}
+
+.saldo h1 {
+  color: #005ca9;
+  font-size: 30px;
+}
+
+/* ações */
+.acoes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* botões */
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.03);
+  opacity: 0.95;
+}
+
+.depositar {
+  background: #005ca9;
+  color: white;
+}
+
+.sacar {
+  background: #ff7a00;
+  color: white;
+}
+
+/* extrato */
+.extrato {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card {
+  background: white;
+  padding: 12px;
+  border-left: 4px solid #ff7a00;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* topo do extrato */
+.linha-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* data */
+.data {
+  font-size: 12px;
+  color: #666;
+}
+
+/* parte de baixo */
+.linha-baixo {
+  margin-top: 5px;
+}
+
+/* cores */
+.positivo {
+  color: #005ca9;
+}
+
+.negativo {
+  color: #ff7a00;
+}
+
+small {
+  color: #666;
+}
